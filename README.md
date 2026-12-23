@@ -38,7 +38,9 @@
 
 ### 網頁
 
-網頁要放在 https 網址上（例如 GitHub Pages），才能使用鏡頭和藍牙。
+網址：**https://a0901001506-dev.github.io/mango-gesture-car/**
+
+網頁要放在 https 網址上（這裡用 GitHub Pages：Settings → Pages → 分支 `main`、資料夾 `/ (root)`），才能使用鏡頭和藍牙。
 
 - Android：Chrome
 - Windows／Mac：Chrome 或 Edge（電腦要有藍牙）
